@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ApprovalFlow for monday.com — Privacy, Security, Terms &amp; Support</title>
+  <style>
+    :root { --blue: #0073ea; --green: #00c875; --text: #323338; --muted: #676879; --bg: #f6f7fb; --card: #fff; --border: #d0d4e4; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Figtree, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--text); background: var(--bg); line-height: 1.6; }
+    header { background: linear-gradient(135deg, #0073ea 0%, #00c875 100%); color: #fff; padding: 44px 20px; text-align: center; }
+    header h1 { margin: 0 0 8px; font-size: 2rem; }
+    header p { margin: 0; opacity: 0.94; font-size: 1.05rem; }
+    nav { background: #fff; border-bottom: 1px solid var(--border); padding: 12px 20px; text-align: center; position: sticky; top: 0; }
+    nav a { color: var(--blue); text-decoration: none; margin: 0 14px; font-weight: 600; font-size: 0.95rem; }
+    main { max-width: 860px; margin: 28px auto; padding: 0 16px 48px; }
+    section { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 24px 28px; margin-bottom: 20px; }
+    h2 { margin-top: 0; color: var(--blue); font-size: 1.35rem; }
+    .badge { display: inline-block; background: rgba(255,255,255,0.2); color: #fff; font-weight: 600; padding: 4px 12px; border-radius: 12px; font-size: 0.82rem; margin-top: 10px; }
+    code { background: #eceff8; padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+    footer { text-align: center; color: var(--muted); font-size: 0.88rem; padding: 16px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ApprovalFlow — Multi-Step Approvals for monday.com</h1>
+    <p>Persistent, auditable approvals with files, subitems, Updates &amp; notifications — built 100% natively on monday.com CDN</p>
+    <span class="badge">Zero External Servers · Zero Data Egress</span>
+  </header>
+  <nav>
+    <a href="#privacy">Privacy Policy</a>
+    <a href="#security">Security</a>
+    <a href="#terms">Terms of Use</a>
+    <a href="#support">Support</a>
+  </nav>
+  <main>
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <p><strong>Effective date:</strong> December 28, 2026 &nbsp;|&nbsp; <strong>Vendor:</strong> SimpleApps</p>
+      <p>ApprovalFlow runs 100% inside your monday.com browser session and <strong>monday.com Apps CDN / Instance Storage</strong>. SimpleApps operates zero external servers, databases, or tracking analytics.</p>
+      <ul>
+        <li><strong>Data stored:</strong> Approval stage definitions, decision status (<code>pending</code>, <code>approved</code>, <code>changes_requested</code>), timestamps, revision numbers, comments, and monday.com user IDs/display names needed for the audit trail — stored exclusively inside <code>monday.storage.instance</code>.</li>
+        <li><strong>No external transfer:</strong> Your board data, item files, subitems, and approval history never leave monday.com infrastructure.</li>
+        <li><strong>Deletion:</strong> Removing the app view or uninstalling ApprovalFlow removes access and clears instance-scoped data per monday.com platform lifecycle. Contact <a href="mailto:simpleappspg@gmail.com">simpleappspg@gmail.com</a> for any privacy questions.</li>
+      </ul>
+    </section>
+    <section id="security">
+      <h2>Security</h2>
+      <ul>
+        <li>Hosted directly on <strong>monday.com CDN Hosting</strong> with strict client-side execution via <code>monday-sdk-js</code>.</li>
+        <li>Minimal OAuth scopes: read boards/items/assets/subitems/users, write status column updates, post item Updates, and send in-app notifications.</li>
+        <li>Immutable revision history ensures approved/rejected decisions never silently reset to pending.</li>
+        <li>CSV exports neutralize spreadsheet formula injection (RFC 4180 compliant).</li>
+      </ul>
+    </section>
+    <section id="terms">
+      <h2>Terms of Use</h2>
+      <p>By installing <strong>ApprovalFlow</strong>, you agree to these terms:</p>
+      <ul>
+        <li><strong>Subscription &amp; Billing:</strong> Managed exclusively through monday.com Marketplace built-in monetization. Free tier includes up to 10 approval requests per month with unlimited users; Starter (\$9/mo) includes up to 100/month; Pro (\$24/mo) includes unlimited requests.</li>
+        <li><strong>Service Provided "As Is":</strong> Availability depends on monday.com platform uptime. SimpleApps is not liable for indirect or consequential damages.</li>
+      </ul>
+    </section>
+    <section id="support">
+      <h2>Support &amp; Documentation</h2>
+      <p>Questions, setup help, or feature requests? Email <a href="mailto:simpleappspg@gmail.com">simpleappspg@gmail.com</a> (typical response: 1–2 business days).</p>
+      <ol>
+        <li>Add the <strong>ApprovalFlow</strong> Item View to any item to launch sequential or parallel approvals, preview attached files, review subitems, and sign off with full audit history.</li>
+        <li>Add the <strong>ApprovalFlow</strong> Board View to monitor pending approvals across your board, map Status column labels, enable automatic Update posts &amp; notifications, and export CSV audit logs.</li>
+      </ol>
+    </section>
+  </main>
+  <footer>&copy; 2026 SimpleApps &middot; <a href="mailto:simpleappspg@gmail.com">simpleappspg@gmail.com</a></footer>
+</body>
+</html>
